@@ -1,0 +1,12 @@
+# MacOS-specific
+*.DS_Store
+
+# Secrets
+.env
+
+# Python
+.venv/
+
+# PDF file for the manual
+volvo_v60_my2012_manual.pdf
+
